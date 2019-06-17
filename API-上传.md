@@ -81,7 +81,7 @@ V2 api 提供一个分发链接，通过此链接会经过 302 跳转来，跳�
 | 功能 | 图片上传接口 |
 | --- | --- |
 | HTTP 请求方式 |  POST |
-| URL  | http://你的网站/api/v1/upload |
+| URL  | http://你的网站/api/v2/upload |
 
 
 请注意如果您的图床开启了 api 认证，需要在 POST 的 `Header` 中增添一项
