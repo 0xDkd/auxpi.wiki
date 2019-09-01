@@ -93,7 +93,7 @@ server {
 auxpi 自带一个控制脚本，您可以使用他进程程序的托管
 
 ```bash
-chomd -u+x manager.sh
+chmod -u+x manager.sh
 bash manager.sh start
 ```
 程序就已经在后台运行起来了
